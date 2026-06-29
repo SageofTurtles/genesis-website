@@ -1,2 +1,2 @@
-# genesis
-Website repo for the Create: Genesis modded Minecraft SMP.
+# Create: Genesis SMP
+Website for the Create: Genesis modded Minecraft SMP.
